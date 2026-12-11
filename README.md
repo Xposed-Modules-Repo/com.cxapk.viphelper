@@ -21,7 +21,7 @@
 - **[辰夕小站](https://link3.cc/cxapk)**
 
 ## 最新版
-**v1.1.16 2026年7月5日**
+**v1.1.20 2026年12月11日**
 
 
 ## 联系我们
@@ -33,5 +33,4 @@
 
 ## 贡献者
 
-腾讯元宝（yuanbao.tencent.com）
 DeepSeek（deepseek.com）
